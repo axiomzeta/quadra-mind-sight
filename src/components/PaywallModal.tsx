@@ -41,7 +41,7 @@ function formatPrice(
  * Digital Goods API. On the open web it explains the subscription and
  * points to the Android app; the web app itself stays ungated.
  *
- * Offer: 7-day free trial, then $14.99/month. The trial is an
+ * Offer: 7-day free trial, then $10.99/month. The trial is an
  * introductory offer configured in Play Console, not code.
  */
 export default function PaywallModal({ isOpen, onClose, sub, blocking }: PaywallModalProps) {
